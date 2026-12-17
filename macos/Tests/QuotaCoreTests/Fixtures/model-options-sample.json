@@ -1,0 +1,68 @@
+{
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "providers": [
+    {
+      "slug": "nous",
+      "name": "Nous Portal",
+      "is_current": false,
+      "authenticated": true
+    },
+    {
+      "slug": "moa",
+      "name": "Mixture of Agents",
+      "is_current": false,
+      "authenticated": true
+    },
+    {
+      "slug": "anthropic",
+      "name": "Anthropic",
+      "is_current": true,
+      "authenticated": true,
+      "usage": {
+        "windows": [
+          {
+            "label": "Current session",
+            "used_percent": 7.0,
+            "resets_at": "2026-11-17T22:10:00.309447+00:00",
+            "scope": "account"
+          },
+          {
+            "label": "Current week",
+            "used_percent": 100.0,
+            "resets_at": "2026-11-24T10:00:00.309467+00:00",
+            "scope": "account"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "openai-codex",
+      "name": "ChatGPT or Codex Subscription",
+      "is_current": false,
+      "authenticated": true,
+      "usage": {
+        "windows": [
+          {
+            "label": "Session",
+            "used_percent": 53.0,
+            "resets_at": "2026-11-17T19:48:43+00:00",
+            "scope": "account"
+          },
+          {
+            "label": "Weekly",
+            "used_percent": 60.0,
+            "resets_at": "2026-11-19T15:37:23+00:00",
+            "scope": "account"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ollama-cloud",
+      "name": "Ollama Cloud",
+      "is_current": false,
+      "authenticated": true
+    }
+  ]
+}

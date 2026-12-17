@@ -1,0 +1,49 @@
+#include <winres.h>
+
+#define IDD_SERVER 101
+#define IDC_SERVER_LABEL 1001
+#define IDC_SERVER_URL 1002
+
+1 ICON "icon.ico"
+
+1 24 "app.manifest"
+
+IDD_SERVER DIALOGEX 0, 0, 220, 82
+STYLE DS_MODALFRAME | DS_SETFONT | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Serveur Hermes"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Adresse du serveur Hermes :", IDC_SERVER_LABEL, 10, 8, 200, 10
+    EDITTEXT IDC_SERVER_URL, 10, 22, 200, 14, ES_AUTOHSCROLL
+    DEFPUSHBUTTON "OK", IDOK, 110, 56, 46, 16
+    PUSHBUTTON "Annuler", IDCANCEL, 164, 56, 46, 16
+END
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 2,3,0,0
+PRODUCTVERSION 2,3,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040c04b0"
+        BEGIN
+            VALUE "CompanyName", "Hermes"
+            VALUE "FileDescription", "Hermes Quota Tray"
+            VALUE "FileVersion", "2.3.0"
+            VALUE "InternalName", "HermesQuotaTray"
+            VALUE "LegalCopyright", "Usage prive"
+            VALUE "OriginalFilename", "HermesQuotaTray.exe"
+            VALUE "ProductName", "Hermes Quota Tray"
+            VALUE "ProductVersion", "2.3.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x40c, 1200
+    END
+END

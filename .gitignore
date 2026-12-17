@@ -1,0 +1,7 @@
+# Compilations
+macos/.build/
+macos/build/
+macos/dist/
+windows/target/
+dist/
+*.zip
